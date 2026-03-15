@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Sushil Acharya</title>
+
+    <!-- Google Fonts: Syne + DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background Layers -->
+    <div class="bg-mesh" aria-hidden="true"></div>
+    <div class="bg-noise" aria-hidden="true"></div>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Primary Navigation">
+        <a class="brand" href="#hero">Sushil Acharya</a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO Section -->
+      <section class="hero section" id="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="particles" id="particles" aria-hidden="true"></div>
+
+        <div class="hero-content container reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h1 class="hero-name">Sushil Acharya</h1>
+          <p class="hero-role">Computer Science Student | Full-Stack Developer</p>
+          <a href="#about" class="btn-primary">Explore My Work</a>
+        </div>
+      </section>
+
+      <!-- ABOUT Section -->
+      <section class="about section" id="about">
+        <div class="container about-grid reveal">
+          <article class="glass-card about-bio">
+            <h2>About Me</h2>
+            <p>
+              I am a Computer Science student at Youngstown State University with a
+              strong foundation in software engineering, data structures, operating
+              systems, and backend web development. I build practical applications
+              with JavaScript, Node.js, Express, SQL, and Python, and enjoy solving
+              real-world problems through clean, reliable code.
+            </p>
+            <a
+              href="https://github.com/sushilach/web-portfolio/raw/main/assets/Sushil_Acharya_Resume.pdf"
+              class="btn-secondary resume-btn"
+              download="Sushil_Acharya_Resume.pdf"
+              target="_blank"
+              rel="noopener"
+            >
+              Resume
+            </a>
+          </article>
+
+          <aside class="glass-card skills-panel">
+            <h3>Skills</h3>
+            <div class="skills-cloud">
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">Gradle</span>
+              <span class="skill-pill">LaTeX</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- EDUCATION Section -->
+      <section class="education section" id="education">
+        <div class="container reveal">
+          <h2 class="section-title">Education</h2>
+          <div class="timeline" id="timeline">
+            <article class="timeline-item glass-card">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <h3>Youngstown State University, Youngstown, OH</h3>
+              <p class="timeline-degree">Bachelor of Science in Computer Science (GPA: 3.82/4)</p>
+              <p class="timeline-year">May 2026</p>
+            </article>
+
+            <article class="timeline-item glass-card">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <h3>St. Lawrence Secondary School, Kathmandu, Nepal</h3>
+              <p class="timeline-degree">High School Certificate</p>
+              <p class="timeline-year">November 2021</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS Section -->
+      <section class="projects section" id="projects">
+        <div class="container reveal">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card glass-card">
+              <h3>Bookstore Web Application</h3>
+              <p>
+                Built a Node.js and Express bookstore platform with Handlebars,
+                dynamic content rendering, order placement, receipt generation,
+                and server-side input validation.
+              </p>
+              <a href="https://github.com/sushilach" target="_blank" rel="noopener" class="btn-secondary">View</a>
+            </article>
+
+            <article class="project-card glass-card">
+              <h3>EXT2 Filesystem Reader/Writer on VirtualBox VDI</h3>
+              <p>
+                Developed a C++ toolset to parse ext2 metadata, read and write files,
+                and navigate directory structures, showcasing low-level filesystem
+                operations and virtual disk handling.
+              </p>
+              <a href="https://github.com/sushilach" target="_blank" rel="noopener" class="btn-secondary">View</a>
+            </article>
+
+            <article class="project-card glass-card">
+              <h3>Gradle-Based Android Project</h3>
+              <p>
+                Built an Android app using the Gradle build system, focused on
+                dependency management, parallel builds, JVM optimization, and
+                modular architecture for smooth app performance.
+              </p>
+              <a href="https://github.com/sushilach" target="_blank" rel="noopener" class="btn-secondary">View</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER Section -->
+    <footer class="site-footer section" id="footer">
+      <div class="container footer-content reveal">
+        <div class="social-links" aria-label="Social Links">
+          <a href="https://github.com/sushilach" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/sushil-acharya-104964267/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:acharyasushil1111@gmail.com" aria-label="Gmail">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+        <p class="copyright">
+          &copy; <span id="year"></span> Sushil Acharya. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
