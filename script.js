@@ -9,6 +9,7 @@ const revealElements = document.querySelectorAll('.reveal');
 const timeline = document.getElementById('timeline');
 const particlesContainer = document.getElementById('particles');
 const yearEl = document.getElementById('year');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // =========================
 // Dynamic Year in Footer
@@ -78,30 +79,37 @@ const revealObserver = new IntersectionObserver(
   }
 );
 
-revealElements.forEach((el) => revealObserver.observe(el));
-if (timeline) revealObserver.observe(timeline);
+if (prefersReducedMotion) {
+  revealElements.forEach((el) => el.classList.add('in-view'));
+  if (timeline) timeline.classList.add('animate');
+} else {
+  revealElements.forEach((el) => revealObserver.observe(el));
+  if (timeline) revealObserver.observe(timeline);
+}
 
 // =========================
 // Floating Particles in Hero
 // =========================
 const particleCount = 18;
 
-for (let i = 0; i < particleCount; i += 1) {
-  const particle = document.createElement('span');
-  particle.className = 'particle';
+if (!prefersReducedMotion && particlesContainer) {
+  for (let i = 0; i < particleCount; i += 1) {
+    const particle = document.createElement('span');
+    particle.className = 'particle';
 
-  const size = Math.random() * 4 + 2;
-  const left = Math.random() * 100;
-  const duration = Math.random() * 14 + 12;
-  const delay = Math.random() * 10;
+    const size = Math.random() * 4 + 2;
+    const left = Math.random() * 100;
+    const duration = Math.random() * 14 + 12;
+    const delay = Math.random() * 10;
 
-  particle.style.width = `${size}px`;
-  particle.style.height = `${size}px`;
-  particle.style.left = `${left}%`;
-  particle.style.animationDuration = `${duration}s`;
-  particle.style.animationDelay = `${delay}s`;
+    particle.style.width = `${size}px`;
+    particle.style.height = `${size}px`;
+    particle.style.left = `${left}%`;
+    particle.style.animationDuration = `${duration}s`;
+    particle.style.animationDelay = `${delay}s`;
 
-  particlesContainer.appendChild(particle);
+    particlesContainer.appendChild(particle);
+  }
 }
 
 // =========================

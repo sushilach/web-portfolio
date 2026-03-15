@@ -351,6 +351,12 @@ h3 {
   margin-top: 1rem;
 }
 
+.resume-note {
+  margin-top: 0.65rem;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
 .skills-cloud {
   display: flex;
   flex-wrap: wrap;
@@ -420,6 +426,56 @@ h3 {
 .timeline-year {
   color: var(--text-soft);
   margin-top: 0.35rem;
+}
+
+/* =========================
+   Experience
+========================= */
+.experience-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.experience-card {
+  padding: 1.1rem;
+}
+
+.experience-header {
+  margin-bottom: 0.6rem;
+}
+
+.experience-meta {
+  color: var(--text-soft);
+  margin-top: 0.35rem;
+}
+
+.experience-role-block + .experience-role-block {
+  margin-top: 1rem;
+}
+
+.experience-role-block h4 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.03rem;
+}
+
+.experience-role-date {
+  color: var(--text-soft);
+  margin-top: 0.2rem;
+}
+
+.experience-role-text {
+  color: var(--text-soft);
+  line-height: 1.6;
+  margin-top: 0.45rem;
+}
+
+.experience-points {
+  list-style: disc;
+  padding-left: 1.1rem;
+  color: var(--text-soft);
+  display: grid;
+  gap: 0.35rem;
+  line-height: 1.6;
 }
 
 /* =========================
